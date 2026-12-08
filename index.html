@@ -82,7 +82,15 @@
   .package .intro { margin: 1rem 0 1.5rem; }
   .package dt { font-weight: 700; color: var(--leaf); margin-top: 1rem; }
   .package dd { margin: 0.15rem 0 0; color: var(--ink); }
+  .package + .package { margin-top: 2rem; }
+  .package.featured { background: var(--melon); border-color: var(--honey); }
+  .package.featured .price { background: var(--milk); }
+  .package.addon { border-style: dashed; }
+  .package .plus { font-weight: 700; margin: 0 0 0.25rem; }
+  .package dd ul { margin: 0.75rem 0 0; padding-left: 1.2rem; }
+  .package dd li { margin-bottom: 0.6rem; }
   .about p { margin: 0 0 1.1rem; }
+  .contact .phone { margin: 1rem 0 0; font-weight: 500; }
   .cred-title { font-size: 1.4rem; margin: 2rem 0 0.75rem; }
   .creds { margin: 0; padding-left: 1.2rem; max-width: 40rem; }
   .creds li { margin-bottom: 0.35rem; }
@@ -148,7 +156,7 @@
       <div class="services">
         <article class="service">
           <h3>Full-spectrum doula care</h3>
-          <p>Support through every outcome and every stage: pregnancy, birth, and postpartum, including abortion, and miscarriage.</p>
+          <p>Support through every outcome and every stage: pregnancy, birth, and postpartum, including abortion and miscarriage.</p>
           <ul>
             <li>Prenatal visits and birth planning</li>
             <li>Continuous support during labor and delivery</li>
@@ -159,7 +167,7 @@
           <h3>Light postpartum meal prep</h3>
           <p>Simple, nourishing food in your fridge so you can rest and recover without worrying about what's for dinner.</p>
           <ul>
-            <li>Light, nourishing meals and snacks with Vegan foods and baked goods available</li>
+            <li>Light, nourishing meals and snacks with vegan foods and baked goods available</li>
             <li>Made around your diet and preferences</li>
             <li>Stocked for the first weeks home</li>
           </ul>
@@ -204,28 +212,58 @@
           <dt>On-demand network and resource access</dt>
           <dd>Direct, personalized access to my vetted NYC address book of specialists, community resources, and practical guides tailored to your family&rsquo;s needs as questions come up, plus text and voice note support between visits.</dd>
         </dl>
-         <div class="package-head">
+      </article>
+
+      <article class="package featured">
+        <div class="package-head">
           <h3>The Shiphrah Package <span>(Birth + Postpartum Support)</span></h3>
           <p class="price">$3,000</p>
         </div>
-        <p class="intro">Named after the courageous Hebrew midwife in Exodus 1 who stood as a fierce protector of mothers and newborn life, this is my
-        signature package for seamless continuity of care from the delivery room into your first weeks at home.
-        </p>
+        <p class="intro">Named after the courageous Hebrew midwife in Exodus 1 who stood as a fierce protector of mothers and newborn life, this is my signature package for seamless continuity of care from the delivery room into your first weeks at home.</p>
+        <p class="plus">Includes everything in the Essential Birth Support Package, plus:</p>
         <dl>
-          <dt>Includes everything in the Essential Birth Support Package, plus:</dt>
-          <dd>20 Hours of Daytime Postpartum Support (to be used within the first 3 months postpartum; valued at $1,100 to
-          $1,200, saving $100 to $200 when bundled):</dd>
-          <dt>Newborn Care & Developmental Soothing: Evidence-based calming techniques and early developmental
-          guidance informed by my Master's in Childhood Education and Newborn Sleep Specialist Training.</dt>
-          <dd>Healthy Sleep Foundations: Gentle, age-appropriate newborn sleep shaping and routine education.</dd>
-          <dt>Continuous labor and delivery support</dt>
-          <dd>In-person presence at home and at your hospital or birth center through birth and 1 to 2 hours immediately postpartum.</dd>
-          <dt>Hands-On Infant Feeding & Latch Support: Ongoing assistance with breastfeeding, pumping, or bottle-feeding
-          routines, along with personalized referrals to trusted NYC IBCLCs from my network if specialized clinical lactation
-          care is needed.</dt>
-          <dd>Household & Maternal Recovery Support: Light meal prep, bottle and pump part sanitizing, nursery organization,
-          restorative warmth practices, and uninterrupted rest breaks for parents.</dt>
-          </dl>
+          <dt>20 hours of daytime postpartum support</dt>
+          <dd>To be used within the first 3 months postpartum. Valued at $1,100 to $1,200, saving $100 to $200 when bundled.
+            <ul>
+              <li><strong>Newborn care and developmental soothing:</strong> Evidence-based calming techniques and early developmental guidance informed by my Master&rsquo;s in Childhood Education and Newborn Sleep Specialist Training.</li>
+              <li><strong>Healthy sleep foundations:</strong> Gentle, age-appropriate newborn sleep shaping and routine education.</li>
+              <li><strong>Hands-on infant feeding and latch support:</strong> Ongoing assistance with breastfeeding, pumping, or bottle-feeding routines, along with personalized referrals to trusted NYC IBCLCs from my network if specialized clinical lactation care is needed.</li>
+              <li><strong>Household and maternal recovery support:</strong> Light meal prep, bottle and pump part sanitizing, nursery organization, restorative warmth practices, and uninterrupted rest breaks for parents.</li>
+            </ul>
+          </dd>
+        </dl>
+      </article>
+
+      <article class="package">
+        <div class="package-head">
+          <h3>Standalone Postpartum and Sleep Support <span>(without birth package)</span></h3>
+          <p class="price">$55 &ndash; $70 / hour</p>
+        </div>
+        <p class="intro">Available for families during the first 3 months postpartum who have already delivered or only need in-home support after baby arrives.</p>
+        <dl>
+          <dt>Daytime postpartum care: $55 to $60 / hour (4-hour shift minimum)</dt>
+          <dd>Includes newborn care, healthy sleep foundations, hands-on feeding support, light meal prep, bottle and pump sanitizing, and maternal recovery care.</dd>
+          <dt>Overnight postpartum and sleep foundations: $65 to $70 / hour (8-hour shift minimum)</dt>
+          <dd>Includes overnight soothing, diaper changes, bottle feeding or bringing baby to you to nurse, and foundational sleep support so you can get restorative rest.</dd>
+          <dt>On-demand network and resource access</dt>
+          <dd>All postpartum clients receive personalized, one-on-one referrals from my curated NYC address book of lactation consultants, pelvic floor therapists, pediatric specialists, and local parent resources as needed.</dd>
+        </dl>
+      </article>
+
+      <article class="package addon">
+        <div class="package-head">
+          <h3>Newborn Sleep Consulting <span>(add-on or sleep consulting only)</span></h3>
+          <p class="price">Contact for pricing</p>
+        </div>
+        <p class="intro">Gentle, realistic guidance on sleep, feeding rhythms, and routines, so everyone in the house gets more rest. Add it to any doula package, or book sleep consulting on its own.</p>
+        <dl>
+          <dt>Sleep space and routine setup</dt>
+          <dd>Help creating a safe, calm sleep environment and a simple routine that fits your family.</dd>
+          <dt>Age-appropriate expectations</dt>
+          <dd>Gentle, age-appropriate newborn sleep shaping and routine education, so you know what&rsquo;s normal at each stage.</dd>
+          <dt>Follow-up support as your baby grows</dt>
+          <dd>Check-ins as your baby&rsquo;s needs change, so your routine can change with them.</dd>
+        </dl>
       </article>
     </div>
   </section>
@@ -250,7 +288,7 @@
   <section class="about" id="about">
     <div class="wrap">
       <h2>About me and my doula philosophy</h2>
-      <p>My name is Rae. I am a melanated, full spectrum doula. My approach to birth and postpartum care is a statistically aware and culturally sensative pre-colonial Christian philosophy that harmonizes ancestral traditions and spiritual grounding with modern, evidence-based science. Drawing from ancestral roots, I believe birth is not a solitary event to endure, but a sacred transition where your body is &ldquo;fearfully and wonderfully made&rdquo; with divine intelligence. Inspired by the courageous advocacy of ancient midwives, I serve as a protector, servant leader, and steady presence. I blend time-honored comfort practices like continuous village-style support, hydrotherapy, rhythmic vocalization, and restorative postpartum warmth with contemporary clinical understanding so every mother feels seen, respected, and culturally affirmed.</p>
+      <p>My name is Rae. I am a melanated, full-spectrum doula. My approach to birth and postpartum care is a statistically aware and culturally sensitive pre-colonial Christian philosophy that harmonizes ancestral traditions and spiritual grounding with modern, evidence-based science. Drawing from ancestral roots, I believe birth is not a solitary event to endure, but a sacred transition where your body is &ldquo;fearfully and wonderfully made&rdquo; with divine intelligence. Inspired by the courageous advocacy of ancient midwives, I serve as a protector, servant leader, and steady presence. I blend time-honored comfort practices like continuous village-style support, hydrotherapy, rhythmic vocalization, and restorative postpartum warmth with contemporary clinical understanding so every mother feels seen, respected, and culturally affirmed.</p>
       <p>To support your family through every stage of this transition, I bring full-spectrum doula training, infant and child CPR certification, specialized newborn sleep training (nearing completion), and a Master&rsquo;s in Childhood Education. Whether you are welcoming your first baby or growing your family, my goal is to wrap around you with calm, practical guidance. I combine hands-on newborn care, early developmental understanding, and spiritual warmth so you feel confident, supported, and never alone as you step into parenthood.</p>
       <h3 class="cred-title">Training and credentials</h3>
       <ul class="creds">
@@ -269,7 +307,7 @@
         <h2>Let's talk</h2>
         <p class="intro">Tell me your due date or wedding date and what you're hoping for. I'll reply within two business days.</p>
         <a class="mail" href="mailto:spiritedndiligent@gmail.com">Spiritedndiligent@gmail.com</a>
-        <p class="mail" href="tel:+15168176284">Phone: (516) 817-6284 </p>
+        <p class="phone">Phone: <a href="tel:+15168176284">(516) 817-6284</a></p>
       </div>
     </div>
   </section>
